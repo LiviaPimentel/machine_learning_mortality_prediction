@@ -1,0 +1,21 @@
+# Data: never commit MIMIC-IV data or anything derived from it (PhysioNet DUA)
+outputs/
+data/
+*.parquet
+*.csv
+*.pickle
+*.pkl
+*.png
+!docs/**/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Notebooks / environment
+.ipynb_checkpoints/
+.env
+.DS_Store

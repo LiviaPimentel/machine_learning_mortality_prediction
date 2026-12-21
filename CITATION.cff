@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "In-hospital mortality prediction in ICU patients: comparison of models and clinical data representations from MIMIC-IV."
+type: software
+authors:
+  - family-names: "Pimentel"
+    given-names: "Livia Fragoso"
+    affiliation: "Institute of Mathematics and Computer Science of Sao Paulo (ICMC-USP)"
+  - family-names: "Suzuki"
+    given-names: "Adriano Kamimura"
+    affiliation: "Institute of Mathematics and Computer Science of Sao Paulo (ICMC-USP)"
+repository-code: "https://github.com/LiviaPimentel/machine_learning_mortality_prediction"
+date-released: "2026-12-20"
